@@ -10,9 +10,9 @@ This page only holds the downloads. There is nothing to build.
 
 | Mod | For | What it does |
 |---|---|---|
-| `gta3-completionist` | GTA III | A checklist and map of everything you have **not** done yet for 100%. Press **F6** while playing. |
-| `gtavc-completionist` | GTA Vice City | The same, for Vice City. |
-| `gtasa-completionist` | GTA San Andreas | The same, for San Andreas. |
+| [`gta3-completionist`](mods/gta3-completionist/README.md) | GTA III | A checklist and map of everything you have **not** done yet for 100%. Press **F6** while playing. |
+| [`gtavc-completionist`](mods/gtavc-completionist/README.md) | GTA Vice City | The same, for Vice City. |
+| [`gtasa-completionist`](mods/gtasa-completionist/README.md) | GTA San Andreas | The same, for San Andreas. |
 
 Each mod's release says which game it is for, what it needs and how to use it.
 
